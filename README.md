@@ -1,6 +1,6 @@
 # PROOF STEPS｜三角形の合同・証明トレーニング
 
-低学力層向けの3段階練習。6つの図形で根拠・合同条件・記号を操作し、白紙証明に移る。日本語のみ。学習記録は端末内、氏名入力なし。白紙証明は自己確認で自動採点しない。Math font: embedded subset of Latin Modern Math (GUST Font License, embedded in HTML).
+低学力層向けの3段階練習。3難易度・18題の図形で根拠・合同条件・記号を操作し、記号入力では1行単位で数学的な対応順を判定し、白紙証明に移る。日本語のみ。学習記録は端末内、氏名入力なし。白紙証明は自己確認で自動採点しない。Math font: embedded subset of Latin Modern Math (GUST Font License, embedded in HTML).
 
 ## README掲載用（日本語）
 
