@@ -10,16 +10,25 @@ export async function smoke({page,width,checkpoint,assert}){
  const wrong=await page.evaluate(()=>choices(slots[cursor]).find(x=>x!==slots[cursor].v));
  await click(wrong);
  assert.equal(await page.evaluate(()=>errors),0);
+ assert.equal(await page.evaluate(()=>score.judged),0,'No grading while typing');
  const n=await page.evaluate(()=>rowEnd-rowStart);
  for(let i=1;i<n;i++)await click(await page.evaluate(()=>slots[cursor].v));
  await page.locator('#checkRow').click();
  assert.equal(await page.evaluate(()=>errors),1);
+ assert.equal(await page.locator('#accuracy').innerText(),'0%');
+ assert(await page.locator('#checkRow').isDisabled(),'Repeated wrong row must not count twice');
  await checkpoint('wrong',{controls:['#checkRow','#clearRow']});
  await page.locator('#clearRow').click();
  assert.equal(await page.evaluate(()=>draft.length),0);
  for(let i=0;i<n;i++)await click(await page.evaluate(()=>slots[cursor].v));
  await page.locator('#checkRow').click();
+ assert.equal(await page.locator('#accuracy').innerText(),'0%','Retry cannot improve first attempt rate');
+ assert.equal(await page.locator('#comboCount').innerText(),'0');
  await checkpoint('correct',{controls:['#hint','#checkRow']});
+ await page.locator('#hint').click();
+ assert.equal(await page.evaluate(()=>score.judged),2,'Hint is assisted unit');
+ await page.locator('#showOne').click();
+ assert.equal(await page.locator('#comboCount').innerText(),'0');
  for(let l=0;l<3;l++){
   for(let m=0;m<3;m++){
    await page.locator('#homeBtn').click();
