@@ -241,7 +241,7 @@ function contextText(o){const f=contextOf(o);return f.length?f.join(' と '):''}
 function expectedWhy(o){
  if(o.group==='reason')return reasonGuide[o.v]||'問題文の条件と、等しさを導く図形の性質を確認しよう。';
  if(o.group==='formula')return (formulaGuide[question.id]||'角や辺を分けて考えよう。');
- if(o.group==='count'||o.group==='anglephrase'||o.group==='adverb'){const n=question.facts.filter(f=>!f[0].startsWith('∠')).length;return question.type==='SSS'?'3組の対応する辺がそれぞれ等しい。':question.type==='SAS'?'2組の対応する辺と、その2辺がつくる角がそれぞれ等しい。': '1組の対応する辺と、その辺の両端にある角がそれぞれ等しい。'}
+ if(o.group==='count'||o.group==='anglephrase'||o.group==='adverb'){return question.type==='SSS'?'3組の対応する辺がそれぞれ等しい。':question.type==='SAS'?'2組の対応する辺と、その2辺がつくる角がそれぞれ等しい。': '1組の対応する辺と、その辺の両端にある角がそれぞれ等しい。'}
  if(o.group==='relation'||o.group==='symbol')return ({'＝':'辺の長さや角の大きさが等しいときは ＝。','≡':'2つの三角形が合同であることを表す記号は ≡。','//':'2直線が平行であることを表す記号は //。','⊥':'2直線が垂直であることを表す記号は ⊥。','△':'三角形の名前の前には △ を書く。','∠':'角の名前の前には ∠ を書く。角の頂点は3文字の中央。'})[o.v]||'記号の意味を確認しよう。';
  if(o.group==='conclusion')return o.v.includes('辺')?'合同な図形の対応する辺の長さは等しい。':'合同な図形の対応する角の大きさは等しい。';
  if(o.group==='finalReason')return o.v==='錯角が等しい'?'錯角が等しければ2直線は平行である。平行線の性質の逆を使う。':'合同で分かった等しさを、最後に示す図形の性質につなげよう。';
@@ -250,7 +250,7 @@ function expectedWhy(o){
 function explainWrong(o,v){
  const f=contextText(o),target=f?'着目：'+f+'。':'';
  if(o.group==='reason'){let selected=reasonGuide[v];return {title:'根拠を見直そう',why:(selected?'選んだ「'+v+'」は、'+selected:'選んだ根拠だけではこの等しさを説明できない。'),next:target+expectedWhy(o)}}
- if(o.group==='formula'){return {title:'式の組み立てを見直そう',why:'選んだ式 '+v+' は、求める辺・角を正しく表していない。',next:target+expectedWhy(o)}}
+ if(o.group==='formula'){let why='選んだ式 '+v+' は、求める辺・角を正しく表していない。';const expected=o.v;if(expected.includes('＋')&&v.includes('−'))why='求める辺・角は複数の部分を合わせた全体。引き算では全体を表せない。';else if(expected.includes('−')&&v.includes('＋'))why='求める辺・角は全体から一部分を取り除いた残り。足し算では大きくなってしまう。';else if(expected.includes('180°')&&!v.includes('180°'))why='一直線がつくる角は180°。正三角形の内角や直角だけでは、ここで必要な全体の角を表せない。';else if(expected.includes('60°')&&v.includes('90°'))why='90°は直角や正方形の内角。ここでは正三角形の内角を使う。';else if(expected.includes('90°')&&v.includes('60°'))why='60°は正三角形の内角。ここでは正方形の直角を使う。';return {title:'式の組み立てを見直そう',why,next:target+expectedWhy(o)}}
  if(o.group==='count'){return {title:'組数を見直そう',why:v.includes('個')?'対応する2つの辺・角をまとめて1組と数える。個数ではない。':'等しいと示した辺の組数が合同条件と合っていない。',next:'番号の付いた3つの等式を見て、辺の等式と角の等式を区別しよう。'}}
  if(o.group==='anglephrase'){return {title:'角の位置を見直そう',why:'合同条件では角の個数だけでなく位置が重要。',next:'等しいと示した辺と角を見比べよう。'+expectedWhy(o)}}
  if(o.group==='adverb')return {title:'対応関係を見直そう',why:'等しいのは対応する辺・角の各組であり、全ての辺や角が互いに等しいとは限らない。',next:'対応する組を一つずつ考えよう。'};
@@ -273,7 +273,6 @@ function correctionHTML(){
  return '<div class="learn-feedback '+(c.resolved?'resolved':'')+'" role="status" aria-live="polite"><div class="learn-title">'+H(c.resolved?'修正できました · 覚えておこう':c.title)+'</div>'+(!c.resolved?'<div class="learn-attempt">あなたの解答：'+H(c.attempt)+'</div>':'')+'<div>'+H(c.resolved?expectedWhy(c.o):c.why)+'</div>'+(!c.resolved?'<div class="learn-next"><b>次に確認</b>　'+H(c.next)+'</div>':'')+'</div>';
 }
 function reviewHTML(){const list=[...reviewLog.values()];if(!list.length)return '';return '<details class="mistake-review" open><summary>今回の見直しポイント（'+list.length+'か所）</summary>'+list.map(c=>'<div class="review-item"><b>'+H(c.title)+'</b><div>'+H(c.next)+'</div></div>').join('')+'</details>'}
-function legacyWrong(o,v){if(o.group==='formula')return '図を見て、角や辺の和・差を式で表そう。';if(o.group==='finalReason')return '合同から分かった等しさと、示したい結論を結びつける図形の性質を選ぼう。';if(o.group==='unit')return '「組」は対応する2本の辺・2つの角をまとめて数える単位。個数とは区別しよう。';if(o.group==='relation')return v==='≡'?'≡ は三角形の合同を表す記号。辺の長さや角の大きさが等しいときは ＝ を使う。':'辺・角の等しさは ＝、三角形の合同は ≡、平行は //。今の空欄の意味を考えよう。';if(o.group==='letter')return '証明の最初に示した三角形の頂点の対応順と、図の位置を確認しよう。';if(o.group==='reason')return o.v==='中点'?'中点は線分を等しい長さに2等分する点。どの2本の長さが等しい？':o.v==='垂直'?'垂直な2直線がつくる角は90°。等しい直角を探そう。':o.v==='共通な長さを足す'?'等しい辺に同じ長さを足すと、和も等しくなるよ。':o.v==='共通な角を引く'?'等しい角から共通な角を引くと、残った角も等しいよ。':'与えられた条件か、共通な辺か、交わる直線や平行線の角の性質かを確認しよう。';if(o.group==='anglephrase')return '2組の辺ならその間の角。1組の辺ならその両端の角。';if(o.group==='count')return v.includes('個')?'対応する2本の辺をまとめて1組と数えるよ。「個」ではなく「組」。':'証明の途中にある辺の等式を数えてみよう。';return o.prompt}
 function wrong(o,v){return explainWrong(o,v).next}
 function success(o){if(o.group==='unit')return '正解！ 対応する辺や角を「組」で数える。';if(o.v==='≡')return '正解！ 合同は ≡ で表す。';if(o.group==='reason')return '正解！ 等しいことの根拠が書けた。';if(o.group==='adverb')return '正解！ 対応する辺・角がそれぞれ等しい。';return '正解！ 次の空欄へ。'}
 function hint(){if(mode===2||screen!=='play'||cursor>=slots.length)return;scoreEvent('assist');hints++;focusHint=true;if(triFocus===3)triFocus=0;const o=slots[cursor],ri=o.row;feedback=mode===1&&draft.length===rowEnd-rowStart?(ri===0||rows[ri].some(x=>x.v==='≡')?'対応する頂点が同じ順になっているか、図を確認しよう。':rows[ri]?.focus?.length?'この行の根拠と、図で対応する辺・角を確認しよう。':'合同条件や結論が正しく書けているか確認しよう。'):o.prompt;fclass='';render()}
