@@ -21,6 +21,7 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: node --test tests/manaty-math.mjs
       - run: node scripts/manaty-qa.mjs
+      - run: node tests/proof-practice.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
