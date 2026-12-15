@@ -1,6 +1,6 @@
 # PROOF STEPS｜三角形の合同・証明トレーニング
 
-低学力層向けの3段階練習。3難易度・18題の図形で根拠・合同条件・記号を操作し、記号入力では1行単位で数学的な対応順を判定し、白紙証明に移る。日本語のみ。学習記録は端末内、氏名入力なし。白紙証明は自己確認で自動採点しない。Math font: embedded subset of Latin Modern Math (GUST Font License, embedded in HTML).
+低学力層向けの3段階練習。3難易度・24題の図形で根拠・合同条件・記号を操作し、記号入力では1行単位で数学的な対応順を判定し、白紙証明に移る。日本語のみ。学習記録は端末内、氏名入力なし。白紙証明は自己確認で自動採点しない。Math font: embedded subset of Latin Modern Math (GUST Font License, embedded in HTML).
 
 ## README掲載用（日本語）
 
@@ -26,3 +26,9 @@ Except for third-party materials and similar content, copyright belongs to the r
 
 Without permission from the rights holder, redistribution of the source code or modified versions, sale of the resource itself, and redistribution as paid content are prohibited.
 
+
+### Phase 5-A-8 候補・再開
+
+自由演習の穴埋め・記号組立は1題を最後まで完成させた時に加点。確定した途中誤答は同じ題の再挑戦に反映する。行・空欄の答えを表示した題は解答閲覧。白紙証明は自己確認、ステップアップは既存の工程別初回80％で昇級する。記号組立は三角形の対応を保つ頂点順や辺向きの同値を受理する。行の並びは教材が示す構成を用いる。
+
+検証は `node --test tests/manaty-math.mjs`、`node scripts/manaty-qa.mjs`、`node tests/proof-practice.mjs`。旧の18題という説明とテストを、出題データの24題（6／10／8）へ合わせた。公開前に実機・拡大・読み上げを別確認する。Practice V1は単独HTMLで開けるよう埋め込んであり、正本のSHA-256は `a2d6d990383b662b623b78659b27bdd9dd6b29b3469dd4e507ae3cb3820106db`。
