@@ -8,7 +8,15 @@ const api=new Function('document','localStorage',js.slice(0,js.indexOf("$('app')
 const dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
 const angle=(a,b,c)=>{const u=a.map((x,i)=>x-b[i]),v=c.map((x,i)=>x-b[i]);return Math.acos((u[0]*v[0]+u[1]*v[1])/(Math.hypot(...u)*Math.hypot(...v)))};
 const near=(a,b)=>Math.abs(a-b)<1e-8;
-test('six questions per level',()=>assert.deepEqual([0,1,2].map(i=>api.atLevel(i).length),[6,6,6]));
+test('all 24 published problems are present at their intended levels',()=>{
+ const expected=[
+  ['sss1','sss2','sas1','sas2','asa1','asa2'],
+  ['std2','std3','std4','std5','std6','high1','high2','high3','high4','high5'],
+  ['challenge1','challenge2','challenge3','challenge4','challenge5','challenge6','challenge7','challenge8']
+ ];
+ assert.deepEqual([0,1,2].map(i=>api.atLevel(i).map(q=>q.id).sort()),expected.map(ids=>ids.sort()));
+ assert.equal(api.problems.length,24);
+});
 for(const q of api.problems)test(q.id,()=>{
  const p=q.p;const val=e=>e.startsWith('∠')?angle(...[...e.slice(1)].map(k=>p[k])):dist(...[...e].map(k=>p[k]));
  for(const [a,b] of [...q.facts,...(q.extra?[q.extra]:[])])assert(near(val(a),val(b)),a+' = '+b);
