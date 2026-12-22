@@ -3,6 +3,7 @@ export async function smoke({page,width,checkpoint,assert}){
  const click=async v=>page.locator('[data-key='+JSON.stringify(v)+']').click();
  const state=()=>page.evaluate(()=>screen);
  const fit=async()=>{if(width>=1000)assert(await page.evaluate(()=>document.documentElement.scrollHeight<=innerHeight+2),'Vertical overflow')};
+ await checkpoint("step",{controls:["#beginStep"]});await page.locator('[data-route="free"]').click();
  await checkpoint('home',{controls:['#begin']});
  await page.locator('[data-mode="1"]').click();
  await page.locator('#begin').click();
@@ -36,7 +37,7 @@ export async function smoke({page,width,checkpoint,assert}){
    await page.locator('[data-mode="'+m+'"]').click();
    await fit();
    await page.locator('#begin').click();
-   for(let q=0;q<6;q++){
+   for(let q=0;q<[6,10,8][l];q++){
     assert.equal(await page.evaluate(()=>question.level||0),l);
     if(m===2){await page.locator('#reveal').click();assert(await page.locator('#selfDone').isDisabled());for(const c of await page.locator('.self').all())await c.check();await page.locator('#selfDone').click()}
     else while(await state()==='play'){
@@ -50,5 +51,5 @@ export async function smoke({page,width,checkpoint,assert}){
    assert.equal(await state(),'summary');
   }
  }
- assert.equal(await page.evaluate(()=>Object.keys(JSON.parse(localStorage.getItem(KEY))).length),54);
+ assert.equal(await page.evaluate(()=>Object.keys(JSON.parse(localStorage.getItem(KEY))).length),72);
 }
