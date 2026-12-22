@@ -245,7 +245,7 @@ body{color:var(--ink)}.eyebrow{color:#45616b}.muted{color:#506572}.task .muted{c
 </style>
 <style>
 @media(min-width:1000px) and (max-height:880px){
- .layout .right .proof{max-height:37vh;overflow:auto}
+ .layout .right:not(:has(.learn-feedback)) .proof{max-height:37vh;overflow:auto}
  .layout .left.panel{padding-block:7px}
  .layout .left h2{margin-block:4px}
  .layout .left .diagram{height:clamp(180px,26vh,218px)}
