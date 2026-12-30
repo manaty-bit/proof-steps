@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PROOF STEPS｜図からつくる合同の証明</title>
+<meta name="theme-color" content="#ffffff"><meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%22245%20-145%201046%201046%22%20role%3D%22img%22%20aria-label%3D%22MANATY%20LAB%22%3E%3Ctitle%3EMANATY%20LAB%3C%2Ftitle%3E%3Crect%20x%3D%22245%22%20y%3D%22-145%22%20width%3D%221046%22%20height%3D%221046%22%20fill%3D%22%23FCF6E9%22%2F%3E%3Cdefs%3E%3CclipPath%20id%3D%22above-water%22%20clipPathUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M%20323%20530.7681%20C%20329.01389%20532.75773%20335.02778%20534.8037%20341.04167%20536.88602%20C%20347.05556%20538.96834%20353.06944%20541.08698%20359.08333%20543.22126%20C%20365.09722%20545.35555%20371.11111%20547.50544%20377.125%20549.64995%20C%20383.13889%20551.79446%20389.15278%20553.93357%20395.16667%20556.04638%20C%20401.18056%20558.15919%20407.19444%20560.24567%20413.20833%20562.28546%20C%20419.22222%20564.32525%20425.23611%20566.31832%20431.25%20568.24521%20C%20437.26389%20570.1721%20443.27778%20572.03278%20449.29167%20573.80909%20C%20455.30556%20575.58539%20461.31944%20577.2773%20467.33333%20578.8683%20C%20473.34722%20580.45929%20479.36111%20581.94934%20485.375%20583.32391%20C%20491.38889%20584.69847%20497.40278%20585.95753%20503.41667%20587.08879%20C%20509.43056%20588.22006%20515.44444%20589.22351%20521.45833%20590.08934%20C%20527.47222%20590.95518%20533.48611%20591.6834%20539.5%20592.26688%20C%20545.51389%20592.85037%20551.52778%20593.28911%20557.54167%20593.57883%20C%20563.55556%20593.86855%20569.56944%20594.00924%20575.58333%20593.99953%20C%20581.59722%20593.98982%20587.61111%20593.82971%20593.625%20593.52076%20C%20599.63889%20593.21181%20605.65278%20592.75403%20611.66667%20592.15188%20C%20617.68056%20591.54973%20623.69444%20590.80323%20629.70833%20589.91965%20C%20635.72222%20589.03608%20641.73611%20588.01546%20647.75%20586.86774%20C%20653.76389%20585.72002%20659.77778%20584.44523%20665.79167%20583.0558%20C%20671.80556%20581.66638%20677.81944%20580.16235%20683.83333%20578.55839%20C%20689.84722%20576.95443%20695.86111%20575.25057%20701.875%20573.46344%20C%20707.88889%20571.67631%20713.90278%20569.80594%20719.91667%20567.87058%20C%20725.93056%20565.93522%20731.94444%20563.93491%20737.95833%20561.88917%20C%20743.97222%20559.84343%20749.98611%20557.7523%20756%20555.63618%20C%20762.01389%20553.52006%20768.02778%20551.37899%20774.04167%20549.23386%20C%20780.05556%20547.08874%20786.06944%20544.9396%20792.08333%20542.80742%20C%20798.09722%20540.67525%20804.11111%20538.56006%20810.125%20536.48252%20C%20816.13889%20534.40498%20822.15278%20532.36511%20828.16667%20530.38283%20C%20834.18056%20528.40055%20840.19444%20526.47588%20846.20833%20524.62762%20C%20852.22222%20522.77936%20858.23611%20521.00753%20864.25%20519.32943%20C%20870.26389%20517.65134%20876.27778%20516.06699%20882.29167%20514.59187%20C%20888.30556%20513.11675%20894.31944%20511.75087%20900.33333%20510.50757%20C%20906.34722%20509.26427%20912.36111%20508.14356%20918.375%20507.15639%20C%20924.38889%20506.16922%20930.40278%20505.3156%20936.41667%20504.60386%20C%20942.43056%20503.89213%20948.44444%20503.32228%20954.45833%20502.8999%20C%20960.47222%20502.47752%20966.48611%20502.2026%20972.5%20502.07782%20C%20978.51389%20501.95305%20984.52778%20501.97843%20990.54167%20502.15371%20C%20996.55556%20502.32899%201002.56944%20502.65416%201008.58333%20503.12606%20C%201014.59722%20503.59797%201020.61111%20504.21659%201026.625%20504.97588%20C%201032.63889%20505.73518%201038.65278%20506.63515%201044.66667%20507.66699%20C%201050.68056%20508.69884%201056.69444%20509.86255%201062.70833%20511.14677%20C%201068.72222%20512.43099%201074.73611%20513.8357%201080.75%20515.34718%20C%201086.76389%20516.85866%201092.77778%20518.47689%201098.79167%20520.18607%20C%201104.80556%20521.89526%201110.81944%20523.69537%201116.83333%20525.56884%20C%201122.84722%20527.44231%201128.86111%20529.3891%201134.875%20531.39022%20C%201140.88889%20533.39134%201146.90278%20535.44675%201152.91667%20537.53639%20C%201158.93056%20539.62603%201164.94444%20541.74987%201170.95833%20543.88717%20C%201176.97222%20546.02447%201182.98611%20548.1752%201189%20550.31837%20L%201400%20550.31837%20L%201400%200%20L%20100%200%20L%20100%20530.76810%20Z%22%2F%3E%3C%2FclipPath%3E%3C%2Fdefs%3E%3Cg%20id%3D%22manatee%22%20clip-path%3D%22url(%23above-water)%22%3E%3Cpath%20d%3D%22M%20548%20466%20C%20518%20512%20459%20517%20422%20481%20C%20391%20451%20388%20408%20411%20371%20C%20429%20344%20459%20332%20489%20324%20C%20497%20322%20502%20319%20508%20312%20C%20569%20241%20637%20225%20705%20225%20C%20806%20225%20885%20276%20944%20349%20C%20979%20392%201005%20428%201039%20428%20C%201062%20428%201080%20405%201108%20404%20C%201150%20402%201181%20437%201176%20480%20C%201173%20509%201155%20529%201137%20543%22%20fill%3D%22none%22%20stroke%3D%22%23182E39%22%20stroke-width%3D%2266%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22602%22%20cy%3D%22367%22%20r%3D%2234%22%20fill%3D%22%23182E39%22%2F%3E%3C%2Fg%3E%3Ccircle%20id%3D%22moon%22%20cx%3D%221025%22%20cy%3D%22209%22%20r%3D%2289%22%20fill%3D%22%23F4BE48%22%2F%3E%3Cpath%20id%3D%22water%22%20d%3D%22M%20323%20530.7681%20C%20329.01389%20532.75773%20335.02778%20534.8037%20341.04167%20536.88602%20C%20347.05556%20538.96834%20353.06944%20541.08698%20359.08333%20543.22126%20C%20365.09722%20545.35555%20371.11111%20547.50544%20377.125%20549.64995%20C%20383.13889%20551.79446%20389.15278%20553.93357%20395.16667%20556.04638%20C%20401.18056%20558.15919%20407.19444%20560.24567%20413.20833%20562.28546%20C%20419.22222%20564.32525%20425.23611%20566.31832%20431.25%20568.24521%20C%20437.26389%20570.1721%20443.27778%20572.03278%20449.29167%20573.80909%20C%20455.30556%20575.58539%20461.31944%20577.2773%20467.33333%20578.8683%20C%20473.34722%20580.45929%20479.36111%20581.94934%20485.375%20583.32391%20C%20491.38889%20584.69847%20497.40278%20585.95753%20503.41667%20587.08879%20C%20509.43056%20588.22006%20515.44444%20589.22351%20521.45833%20590.08934%20C%20527.47222%20590.95518%20533.48611%20591.6834%20539.5%20592.26688%20C%20545.51389%20592.85037%20551.52778%20593.28911%20557.54167%20593.57883%20C%20563.55556%20593.86855%20569.56944%20594.00924%20575.58333%20593.99953%20C%20581.59722%20593.98982%20587.61111%20593.82971%20593.625%20593.52076%20C%20599.63889%20593.21181%20605.65278%20592.75403%20611.66667%20592.15188%20C%20617.68056%20591.54973%20623.69444%20590.80323%20629.70833%20589.91965%20C%20635.72222%20589.03608%20641.73611%20588.01546%20647.75%20586.86774%20C%20653.76389%20585.72002%20659.77778%20584.44523%20665.79167%20583.0558%20C%20671.80556%20581.66638%20677.81944%20580.16235%20683.83333%20578.55839%20C%20689.84722%20576.95443%20695.86111%20575.25057%20701.875%20573.46344%20C%20707.88889%20571.67631%20713.90278%20569.80594%20719.91667%20567.87058%20C%20725.93056%20565.93522%20731.94444%20563.93491%20737.95833%20561.88917%20C%20743.97222%20559.84343%20749.98611%20557.7523%20756%20555.63618%20C%20762.01389%20553.52006%20768.02778%20551.37899%20774.04167%20549.23386%20C%20780.05556%20547.08874%20786.06944%20544.9396%20792.08333%20542.80742%20C%20798.09722%20540.67525%20804.11111%20538.56006%20810.125%20536.48252%20C%20816.13889%20534.40498%20822.15278%20532.36511%20828.16667%20530.38283%20C%20834.18056%20528.40055%20840.19444%20526.47588%20846.20833%20524.62762%20C%20852.22222%20522.77936%20858.23611%20521.00753%20864.25%20519.32943%20C%20870.26389%20517.65134%20876.27778%20516.06699%20882.29167%20514.59187%20C%20888.30556%20513.11675%20894.31944%20511.75087%20900.33333%20510.50757%20C%20906.34722%20509.26427%20912.36111%20508.14356%20918.375%20507.15639%20C%20924.38889%20506.16922%20930.40278%20505.3156%20936.41667%20504.60386%20C%20942.43056%20503.89213%20948.44444%20503.32228%20954.45833%20502.8999%20C%20960.47222%20502.47752%20966.48611%20502.2026%20972.5%20502.07782%20C%20978.51389%20501.95305%20984.52778%20501.97843%20990.54167%20502.15371%20C%20996.55556%20502.32899%201002.56944%20502.65416%201008.58333%20503.12606%20C%201014.59722%20503.59797%201020.61111%20504.21659%201026.625%20504.97588%20C%201032.63889%20505.73518%201038.65278%20506.63515%201044.66667%20507.66699%20C%201050.68056%20508.69884%201056.69444%20509.86255%201062.70833%20511.14677%20C%201068.72222%20512.43099%201074.73611%20513.8357%201080.75%20515.34718%20C%201086.76389%20516.85866%201092.77778%20518.47689%201098.79167%20520.18607%20C%201104.80556%20521.89526%201110.81944%20523.69537%201116.83333%20525.56884%20C%201122.84722%20527.44231%201128.86111%20529.3891%201134.875%20531.39022%20C%201140.88889%20533.39134%201146.90278%20535.44675%201152.91667%20537.53639%20C%201158.93056%20539.62603%201164.94444%20541.74987%201170.95833%20543.88717%20C%201176.97222%20546.02447%201182.98611%20548.1752%201189%20550.31837%22%20stroke%3D%22%2359B29F%22%20stroke-width%3D%2266%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E"/>
+<!-- Latin Modern Math font subset: % This is a preliminary version (2006-09-30), barring acceptance from
+% the LaTeX Project Team and other feedback, of the GUST Font License.
+% (GUST is the Polish TeX Users Group, http://www.gust.org.pl)
+%
+% For the most recent version of this license see
+% http://www.gust.org.pl/fonts/licenses/GUST-FONT-LICENSE.txt
+% or
+% http://tug.org/fonts/licenses/GUST-FONT-LICENSE.txt
+%
+% This work may be distributed and/or modified under the conditions
+% of the LaTeX Project Public License, either version 1.3c of this
+% license or (at your option) any later version.
+% 
+% Please also observe the following clause:
+% 1) it is requested, but not legally required, that derived works be
+%    distributed only after changing the names of the fonts comprising this
+%    work and given in an accompanying "manifest", and that the
+%    files comprising the Work, as listed in the manifest, also be given
+%    new names. Any exceptions to this request are also given in the
+%    manifest.
+%    
+%    We recommend the manifest be given in a separate file named
+%    MANIFEST-<fontid>.txt, where <fontid> is some unique identification
+%    of the font family. If a separate "readme" file accompanies the Work, 
+%    we recommend a name of the form README-<fontid>.txt.
+%
+% The latest version of the LaTeX Project Public License is in
+% http://www.latex-project.org/lppl.txt and version 1.3c or later
+% is part of all distributions of LaTeX version 2006/05/20 or later.
+
+ -->
+<style>
+/* Latin Modern Math subset from MANATY LAB PROOF STEPS, GUST Font License */
+@font-face{font-family:ProofMath;src:url(data:font/woff2;base64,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) format('woff2');font-display:swap}
+
+*{box-sizing:border-box}body{--ink:#192f42;--teal:#006c62;--rule:#ccd8db;--blue:#235aa5;--clay:#a34b08;--wash:#edf4f5;margin:0;color:var(--ink);background:#f4f6f5;font-family:system-ui,"Hiragino Sans","Noto Sans CJK JP",sans-serif;line-height:1.55;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+button{font:inherit;cursor:pointer;background:white;min-height:46px;font-size:15px;line-height:1.35;font-weight:650;color:inherit;border:1px solid var(--rule);border-radius:11px;padding:7px 12px;touch-action:manipulation}
+button:active{transform:translateY(1px)}button:focus-visible,summary:focus-visible{outline:3px solid #029f92;outline-offset:1px}
+.b,.accent{color:var(--teal)}button svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:2;vertical-align:middle}
+header{background:white;border-bottom:1px solid var(--rule)}
+header>div{max-width:1140px;margin:auto;display:flex;align-items:center;padding:6px 18px;gap:10px}
+header img{height:38px;width:38px}header strong{font-size:20px;letter-spacing:-.6px}header small{white-space:nowrap;font-size:13px;background:#e1f3ed;color:var(--teal);padding:2px 7px;border-radius:5px;font-weight:700}
+.tools{margin-left:auto;display:flex;gap:4px}.tools button{min-width:44px;min-height:44px;border:0;padding:6px}
+.tools button:disabled{opacity:.28;cursor:default}
+main{width:100%;max-width:1140px;margin:0 auto;display:grid;grid-template-columns:1.17fr 1fr;padding:clamp(12px,3vh,32px) 18px;gap:16px}
+section{min-width:0;border:1px solid var(--rule);background:white;border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.prob{padding:18px 22px 14px;font-size:17px}
+.line{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}.line+.line{margin-top:4px}
+.tag{font-size:13px;letter-spacing:.08em;font-weight:750;color:var(--teal);white-space:nowrap}
+.math,.diagram text{font-family:ProofMath,"Cambria Math",math;font-size:1.2em;font-weight:400;letter-spacing:0;line-height:1.22;white-space:nowrap;font-style:normal}.rel{margin-inline:.277778em}.target{color:#162e4b;font-weight:700}
+.board{position:relative;display:grid;place-items:center;flex:1;min-height:285px;background:#f6faf9 radial-gradient(#d9e5e1 1px,transparent 1px) center/19px 19px;border-block:1px solid #d7e2df}
+.diagram{width:100%;height:100%;position:absolute;inset:0;touch-action:manipulation}
+.diagram text{fill:var(--ink);font-size:20px}
+.hit{fill:transparent;stroke:none;pointer-events:all;outline:none}
+.hit[role=button]{cursor:pointer}.hit:focus-visible{fill:#136acb;fill-opacity:.15}
+.edge,.tick,.halo{fill:none;stroke-linecap:round;stroke-linejoin:round;pointer-events:none;transition:stroke .2s ease}.tick{stroke-width:2.5}
+.mem{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:13px;gap:8px}
+.slot{border:1px dashed #b4c5cb;min-height:60px;border-radius:10px;display:grid;place-items:center;align-content:center;line-height:1.3;color:#526876;font-size:14px}
+.slot small{font-size:12px;font-weight:600}.slot .math{font-size:20px}
+.blue{color:#174e92;background:#eaf2ff;border:1px solid #b5d1fa}.orange{color:#93450b;background:#fff2df;border:1px solid #ebc894}.green{color:#006355;background:#e3f5ee;border:1px solid #9bd2bf}
+.right{padding:24px;min-height:min(620px,80dvh)}
+.meta{display:flex;align-items:center;justify-content:space-between;color:var(--teal);font-size:14px;font-weight:750}
+.meta button{display:flex;align-items:center;gap:5px;background:#eef6f4;min-height:42px;border:0;padding-inline:12px;font-size:14px}
+.steps{margin:10px 0 24px;display:flex;gap:6px}.steps i{flex:1;background:#e1e9e9;height:5px;border-radius:10px}.steps .done{background:var(--teal)}.steps .now{background:#65b6a4}
+h1{font-size:clamp(20px,2.12vw,26px);line-height:1.45;letter-spacing:.01em;margin:0 0 10px;text-wrap:pretty}
+p{margin:0}.instruction{color:#425a6e;font-size:16px}
+.answer{display:grid;gap:10px;margin-top:18px}
+.answer .pick{text-align:left;min-height:56px;padding:10px 14px;display:flex;align-items:center;gap:12px;font-size:16px}
+.letter{width:27px;height:27px;background:#edf3f7;font-size:14px;color:#365064;display:grid;place-items:center;border-radius:50%;flex-shrink:0}
+.answer .primary,.primary{background:#006a5f;color:white;border-color:#006a5f;min-height:48px}
+.answer button.wrong{background:#fff4e4;border-color:#dbb078}
+.row{display:flex;align-items:center;justify-content:center;gap:6px}
+.row button{flex:1;min-width:0;padding:5px 1px}.row button .math{font-size:19px}
+.row button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--teal);background:#e7f6ee}
+.feedback{font-size:15px;line-height:1.6;padding:11px 13px;background:#edf8f2;color:#00594c;border-radius:10px;margin-top:14px}
+.feedback.hint{background:#fff4dd;color:#774009}
+.selected{display:flex;gap:8px;align-items:center;justify-content:center;font-size:19px;background:#f5f8fa;border:1px solid #d3dfe5;min-height:64px;border-radius:10px}
+.box{border-bottom:2px solid #68918c;display:inline-block;width:1.15em;text-align:center;min-height:1.25em;color:var(--teal)}
+#bottom{margin-top:auto;padding-top:12px}
+details{margin-top:14px;border-top:1px solid #dde5e6;padding-top:6px}
+summary{font-size:14px;font-weight:700;cursor:pointer;color:#42576c;padding:9px 0}
+.proof{font-size:16px;line-height:1.85}.proof div{margin:4px 0}.proof .eq{padding-left:1em}.proof strong{color:var(--teal)}
+dialog{padding:19px;width:min(430px,94vw);border:1px solid #d0dcdc;border-radius:14px;color:var(--ink)}dialog::backdrop{background:#122d4060}
+dialog form{display:flex;gap:8px;margin-top:15px}dialog button{flex:1}
+[hidden]{display:none!important}
+@media(hover:hover){button:hover:not(:disabled){border-color:var(--teal);box-shadow:0 0 0 1px var(--teal)}}
+@media(max-width:760px) and (orientation:portrait){
+ header>div{padding:2px 9px;gap:6px}header strong{font-size:17px}header img{width:31px;height:31px}header small{font-size:11px}
+ main{padding:7px max(7px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(7px,env(safe-area-inset-left));grid-template-columns:1fr;gap:7px}
+ section{border-radius:14px}.prob{padding:8px 12px;font-size:15px}.line{gap:8px}.line+.line{margin-top:2px}
+ .board{flex:none;min-height:0;height:clamp(178px,34dvh,350px)}
+ .mem{padding:6px;gap:5px}.slot{font-size:13px;min-height:43px;border-radius:8px}.slot .math{font-size:17px}.slot small{font-size:11px}
+ .right{min-height:0;padding:8px 12px 12px}.meta{font-size:13px}.meta button{min-height:38px}
+ .steps{margin:4px 0 10px}.steps i{height:4px}h1{font-size:19px;margin:0 0 5px}.instruction,.feedback{font-size:14px}.feedback{padding:8px 10px;margin-top:7px}
+ .answer{gap:6px;margin-top:10px}.answer .pick{min-height:46px;font-size:15px;padding:6px 9px;gap:8px}
+ #bottom{padding-top:0}.selected{min-height:46px}details{margin-top:8px;padding:0}
+ body[data-step="2"] .board,body[data-step="3"] .board,body[data-step="5"] .board{height:clamp(156px,29dvh,325px)}
+ body[data-step="6"] .board{height:clamp(162px,25dvh,255px)}
+}
+@media(max-width:760px) and (orientation:portrait) and (max-height:685px){
+ .board{height:clamp(150px,29dvh,200px)}.prob{padding:5px 9px;font-size:14px}.tag{font-size:12px}.line{gap:6px}.mem{padding:4px}.slot{min-height:38px}.slot .math{font-size:16px}
+ .right{padding:6px 9px 10px}.answer{gap:4px;margin-top:6px}.answer .pick{font-size:14px;min-height:44px}
+ .steps{margin:2px 0 6px}h1{font-size:17px}.instruction{font-size:14px}.meta button{min-height:34px}.letter{width:22px;height:22px}
+ .row button .math{font-size:17px}
+}
+@media(max-height:540px) and (orientation:landscape){
+ header>div{height:45px;padding:0 9px}header img{width:28px;height:28px}header strong{font-size:17px}
+ main{padding:4px 7px;height:calc(100dvh - 46px);gap:6px;grid-template-columns:1fr 1fr}
+ .board{min-height:115px}.mem{padding:4px;gap:4px}.slot{min-height:38px}.slot .math{font-size:15px}.slot small{font-size:10px}
+ .prob{padding:4px 8px;font-size:14px}.tag{font-size:12px}.line{gap:5px}.line+.line{margin-top:0}
+ .right{overflow:auto;min-height:0;padding:6px 10px}.answer{gap:5px;margin-top:6px}.answer .pick{min-height:39px;font-size:14px;padding:4px 6px}
+ .meta button{min-height:34px}.meta{font-size:12px}.steps{margin:3px 0 6px}.instruction{font-size:14px}h1{font-size:17px;margin-bottom:4px}.feedback{margin-top:7px;padding:6px;font-size:14px}#bottom{padding:0}
+ .row button .math{font-size:16px}
+}
+@media(max-width:363px){header small{display:none}}
+@media(max-width:760px) and (orientation:portrait) and (max-height:685px),(max-height:360px) and (orientation:landscape){
+body:is([data-step="2"],[data-step="3"],[data-step="5"]) .instruction{display:none}
+body:is([data-step="2"],[data-step="3"],[data-step="5"]) h1{font-size:16px}
+.answer .pick{font-size:14px;line-height:1.25;padding:4px 6px;gap:6px}
+}
+@media(max-width:760px) and (orientation:portrait) and (max-height:590px){
+body:is([data-step="2"],[data-step="3"],[data-step="5"]) .board{height:141px}
+}
+@media(max-height:360px) and (orientation:landscape){
+.right{padding-block:4px}.meta button{min-height:30px}.steps{margin:2px 0 4px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+header a,.return{display:inline-flex;align-items:center;justify-content:center;min-height:44px;color:inherit;text-decoration:none}
+header a:focus-visible,.return:focus-visible{outline:3px solid #029f92;border-radius:6px}
+.return{font-weight:650;font-size:15px;color:var(--teal);border:1px solid var(--rule);border-radius:11px}
+@media(min-width:1000px) and (max-height:800px){
+ body[data-step="6"] .right{padding:17px 22px}
+ body[data-step="6"] .steps{margin:6px 0 12px}
+ body[data-step="6"] .proof{line-height:1.65}
+ body[data-step="6"] .answer{margin-top:10px;gap:6px}
+}
+</style></head><body>
+<header><div><a class="brand" href="https://manaty-bit.github.io/math-app-portal/" aria-label="MANATY LAB ポータル"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjI0NSAtMTQ1IDEwNDYgMTA0NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJNQU5BVFkgTEFCIj48dGl0bGU+TUFOQVRZIExBQjwvdGl0bGU+PHJlY3QgeD0iMjQ1IiB5PSItMTQ1IiB3aWR0aD0iMTA0NiIgaGVpZ2h0PSIxMDQ2IiBmaWxsPSIjRkNGNkU5Ii8+PGRlZnM+PGNsaXBQYXRoIGlkPSJhYm92ZS13YXRlciIgY2xpcFBhdGhVbml0cz0idXNlclNwYWNlT25Vc2UiPjxwYXRoIGQ9Ik0gMzIzIDUzMC43NjgxIEMgMzI5LjAxMzg5IDUzMi43NTc3MyAzMzUuMDI3NzggNTM0LjgwMzcgMzQxLjA0MTY3IDUzNi44ODYwMiBDIDM0Ny4wNTU1NiA1MzguOTY4MzQgMzUzLjA2OTQ0IDU0MS4wODY5OCAzNTkuMDgzMzMgNTQzLjIyMTI2IEMgMzY1LjA5NzIyIDU0NS4zNTU1NSAzNzEuMTExMTEgNTQ3LjUwNTQ0IDM3Ny4xMjUgNTQ5LjY0OTk1IEMgMzgzLjEzODg5IDU1MS43OTQ0NiAzODkuMTUyNzggNTUzLjkzMzU3IDM5NS4xNjY2NyA1NTYuMDQ2MzggQyA0MDEuMTgwNTYgNTU4LjE1OTE5IDQwNy4xOTQ0NCA1NjAuMjQ1NjcgNDEzLjIwODMzIDU2Mi4yODU0NiBDIDQxOS4yMjIyMiA1NjQuMzI1MjUgNDI1LjIzNjExIDU2Ni4zMTgzMiA0MzEuMjUgNTY4LjI0NTIxIEMgNDM3LjI2Mzg5IDU3MC4xNzIxIDQ0My4yNzc3OCA1NzIuMDMyNzggNDQ5LjI5MTY3IDU3My44MDkwOSBDIDQ1NS4zMDU1NiA1NzUuNTg1MzkgNDYxLjMxOTQ0IDU3Ny4yNzczIDQ2Ny4zMzMzMyA1NzguODY4MyBDIDQ3My4zNDcyMiA1ODAuNDU5MjkgNDc5LjM2MTExIDU4MS45NDkzNCA0ODUuMzc1IDU4My4zMjM5MSBDIDQ5MS4zODg4OSA1ODQuNjk4NDcgNDk3LjQwMjc4IDU4NS45NTc1MyA1MDMuNDE2NjcgNTg3LjA4ODc5IEMgNTA5LjQzMDU2IDU4OC4yMjAwNiA1MTUuNDQ0NDQgNTg5LjIyMzUxIDUyMS40NTgzMyA1OTAuMDg5MzQgQyA1MjcuNDcyMjIgNTkwLjk1NTE4IDUzMy40ODYxMSA1OTEuNjgzNCA1MzkuNSA1OTIuMjY2ODggQyA1NDUuNTEzODkgNTkyLjg1MDM3IDU1MS41Mjc3OCA1OTMuMjg5MTEgNTU3LjU0MTY3IDU5My41Nzg4MyBDIDU2My41NTU1NiA1OTMuODY4NTUgNTY5LjU2OTQ0IDU5NC4wMDkyNCA1NzUuNTgzMzMgNTkzLjk5OTUzIEMgNTgxLjU5NzIyIDU5My45ODk4MiA1ODcuNjExMTEgNTkzLjgyOTcxIDU5My42MjUgNTkzLjUyMDc2IEMgNTk5LjYzODg5IDU5My4yMTE4MSA2MDUuNjUyNzggNTkyLjc1NDAzIDYxMS42NjY2NyA1OTIuMTUxODggQyA2MTcuNjgwNTYgNTkxLjU0OTczIDYyMy42OTQ0NCA1OTAuODAzMjMgNjI5LjcwODMzIDU4OS45MTk2NSBDIDYzNS43MjIyMiA1ODkuMDM2MDggNjQxLjczNjExIDU4OC4wMTU0NiA2NDcuNzUgNTg2Ljg2Nzc0IEMgNjUzLjc2Mzg5IDU4NS43MjAwMiA2NTkuNzc3NzggNTg0LjQ0NTIzIDY2NS43OTE2NyA1ODMuMDU1OCBDIDY3MS44MDU1NiA1ODEuNjY2MzggNjc3LjgxOTQ0IDU4MC4xNjIzNSA2ODMuODMzMzMgNTc4LjU1ODM5IEMgNjg5Ljg0NzIyIDU3Ni45NTQ0MyA2OTUuODYxMTEgNTc1LjI1MDU3IDcwMS44NzUgNTczLjQ2MzQ0IEMgNzA3Ljg4ODg5IDU3MS42NzYzMSA3MTMuOTAyNzggNTY5LjgwNTk0IDcxOS45MTY2NyA1NjcuODcwNTggQyA3MjUuOTMwNTYgNTY1LjkzNTIyIDczMS45NDQ0NCA1NjMuOTM0OTEgNzM3Ljk1ODMzIDU2MS44ODkxNyBDIDc0My45NzIyMiA1NTkuODQzNDMgNzQ5Ljk4NjExIDU1Ny43NTIzIDc1NiA1NTUuNjM2MTggQyA3NjIuMDEzODkgNTUzLjUyMDA2IDc2OC4wMjc3OCA1NTEuMzc4OTkgNzc0LjA0MTY3IDU0OS4yMzM4NiBDIDc4MC4wNTU1NiA1NDcuMDg4NzQgNzg2LjA2OTQ0IDU0NC45Mzk2IDc5Mi4wODMzMyA1NDIuODA3NDIgQyA3OTguMDk3MjIgNTQwLjY3NTI1IDgwNC4xMTExMSA1MzguNTYwMDYgODEwLjEyNSA1MzYuNDgyNTIgQyA4MTYuMTM4ODkgNTM0LjQwNDk4IDgyMi4xNTI3OCA1MzIuMzY1MTEgODI4LjE2NjY3IDUzMC4zODI4MyBDIDgzNC4xODA1NiA1MjguNDAwNTUgODQwLjE5NDQ0IDUyNi40NzU4OCA4NDYuMjA4MzMgNTI0LjYyNzYyIEMgODUyLjIyMjIyIDUyMi43NzkzNiA4NTguMjM2MTEgNTIxLjAwNzUzIDg2NC4yNSA1MTkuMzI5NDMgQyA4NzAuMjYzODkgNTE3LjY1MTM0IDg3Ni4yNzc3OCA1MTYuMDY2OTkgODgyLjI5MTY3IDUxNC41OTE4NyBDIDg4OC4zMDU1NiA1MTMuMTE2NzUgODk0LjMxOTQ0IDUxMS43NTA4NyA5MDAuMzMzMzMgNTEwLjUwNzU3IEMgOTA2LjM0NzIyIDUwOS4yNjQyNyA5MTIuMzYxMTEgNTA4LjE0MzU2IDkxOC4zNzUgNTA3LjE1NjM5IEMgOTI0LjM4ODg5IDUwNi4xNjkyMiA5MzAuNDAyNzggNTA1LjMxNTYgOTM2LjQxNjY3IDUwNC42MDM4NiBDIDk0Mi40MzA1NiA1MDMuODkyMTMgOTQ4LjQ0NDQ0IDUwMy4zMjIyOCA5NTQuNDU4MzMgNTAyLjg5OTkgQyA5NjAuNDcyMjIgNTAyLjQ3NzUyIDk2Ni40ODYxMSA1MDIuMjAyNiA5NzIuNSA1MDIuMDc3ODIgQyA5NzguNTEzODkgNTAxLjk1MzA1IDk4NC41Mjc3OCA1MDEuOTc4NDMgOTkwLjU0MTY3IDUwMi4xNTM3MSBDIDk5Ni41NTU1NiA1MDIuMzI4OTkgMTAwMi41Njk0NCA1MDIuNjU0MTYgMTAwOC41ODMzMyA1MDMuMTI2MDYgQyAxMDE0LjU5NzIyIDUwMy41OTc5NyAxMDIwLjYxMTExIDUwNC4yMTY1OSAxMDI2LjYyNSA1MDQuOTc1ODggQyAxMDMyLjYzODg5IDUwNS43MzUxOCAxMDM4LjY1Mjc4IDUwNi42MzUxNSAxMDQ0LjY2NjY3IDUwNy42NjY5OSBDIDEwNTAuNjgwNTYgNTA4LjY5ODg0IDEwNTYuNjk0NDQgNTA5Ljg2MjU1IDEwNjIuNzA4MzMgNTExLjE0Njc3IEMgMTA2OC43MjIyMiA1MTIuNDMwOTkgMTA3NC43MzYxMSA1MTMuODM1NyAxMDgwLjc1IDUxNS4zNDcxOCBDIDEwODYuNzYzODkgNTE2Ljg1ODY2IDEwOTIuNzc3NzggNTE4LjQ3Njg5IDEwOTguNzkxNjcgNTIwLjE4NjA3IEMgMTEwNC44MDU1NiA1MjEuODk1MjYgMTExMC44MTk0NCA1MjMuNjk1MzcgMTExNi44MzMzMyA1MjUuNTY4ODQgQyAxMTIyLjg0NzIyIDUyNy40NDIzMSAxMTI4Ljg2MTExIDUyOS4zODkxIDExMzQuODc1IDUzMS4zOTAyMiBDIDExNDAuODg4ODkgNTMzLjM5MTM0IDExNDYuOTAyNzggNTM1LjQ0Njc1IDExNTIuOTE2NjcgNTM3LjUzNjM5IEMgMTE1OC45MzA1NiA1MzkuNjI2MDMgMTE2NC45NDQ0NCA1NDEuNzQ5ODcgMTE3MC45NTgzMyA1NDMuODg3MTcgQyAxMTc2Ljk3MjIyIDU0Ni4wMjQ0NyAxMTgyLjk4NjExIDU0OC4xNzUyIDExODkgNTUwLjMxODM3IEwgMTQwMCA1NTAuMzE4MzcgTCAxNDAwIDAgTCAxMDAgMCBMIDEwMCA1MzAuNzY4MTAgWiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGlkPSJtYW5hdGVlIiBjbGlwLXBhdGg9InVybCgjYWJvdmUtd2F0ZXIpIj48cGF0aCBkPSJNIDU0OCA0NjYgQyA1MTggNTEyIDQ1OSA1MTcgNDIyIDQ4MSBDIDM5MSA0NTEgMzg4IDQwOCA0MTEgMzcxIEMgNDI5IDM0NCA0NTkgMzMyIDQ4OSAzMjQgQyA0OTcgMzIyIDUwMiAzMTkgNTA4IDMxMiBDIDU2OSAyNDEgNjM3IDIyNSA3MDUgMjI1IEMgODA2IDIyNSA4ODUgMjc2IDk0NCAzNDkgQyA5NzkgMzkyIDEwMDUgNDI4IDEwMzkgNDI4IEMgMTA2MiA0MjggMTA4MCA0MDUgMTEwOCA0MDQgQyAxMTUwIDQwMiAxMTgxIDQzNyAxMTc2IDQ4MCBDIDExNzMgNTA5IDExNTUgNTI5IDExMzcgNTQzIiBmaWxsPSJub25lIiBzdHJva2U9IiMxODJFMzkiIHN0cm9rZS13aWR0aD0iNjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjYwMiIgY3k9IjM2NyIgcj0iMzQiIGZpbGw9IiMxODJFMzkiLz48L2c+PGNpcmNsZSBpZD0ibW9vbiIgY3g9IjEwMjUiIGN5PSIyMDkiIHI9Ijg5IiBmaWxsPSIjRjRCRTQ4Ii8+PHBhdGggaWQ9IndhdGVyIiBkPSJNIDMyMyA1MzAuNzY4MSBDIDMyOS4wMTM4OSA1MzIuNzU3NzMgMzM1LjAyNzc4IDUzNC44MDM3IDM0MS4wNDE2NyA1MzYuODg2MDIgQyAzNDcuMDU1NTYgNTM4Ljk2ODM0IDM1My4wNjk0NCA1NDEuMDg2OTggMzU5LjA4MzMzIDU0My4yMjEyNiBDIDM2NS4wOTcyMiA1NDUuMzU1NTUgMzcxLjExMTExIDU0Ny41MDU0NCAzNzcuMTI1IDU0OS42NDk5NSBDIDM4My4xMzg4OSA1NTEuNzk0NDYgMzg5LjE1Mjc4IDU1My45MzM1NyAzOTUuMTY2NjcgNTU2LjA0NjM4IEMgNDAxLjE4MDU2IDU1OC4xNTkxOSA0MDcuMTk0NDQgNTYwLjI0NTY3IDQxMy4yMDgzMyA1NjIuMjg1NDYgQyA0MTkuMjIyMjIgNTY0LjMyNTI1IDQyNS4yMzYxMSA1NjYuMzE4MzIgNDMxLjI1IDU2OC4yNDUyMSBDIDQzNy4yNjM4OSA1NzAuMTcyMSA0NDMuMjc3NzggNTcyLjAzMjc4IDQ0OS4yOTE2NyA1NzMuODA5MDkgQyA0NTUuMzA1NTYgNTc1LjU4NTM5IDQ2MS4zMTk0NCA1NzcuMjc3MyA0NjcuMzMzMzMgNTc4Ljg2ODMgQyA0NzMuMzQ3MjIgNTgwLjQ1OTI5IDQ3OS4zNjExMSA1ODEuOTQ5MzQgNDg1LjM3NSA1ODMuMzIzOTEgQyA0OTEuMzg4ODkgNTg0LjY5ODQ3IDQ5Ny40MDI3OCA1ODUuOTU3NTMgNTAzLjQxNjY3IDU4Ny4wODg3OSBDIDUwOS40MzA1NiA1ODguMjIwMDYgNTE1LjQ0NDQ0IDU4OS4yMjM1MSA1MjEuNDU4MzMgNTkwLjA4OTM0IEMgNTI3LjQ3MjIyIDU5MC45NTUxOCA1MzMuNDg2MTEgNTkxLjY4MzQgNTM5LjUgNTkyLjI2Njg4IEMgNTQ1LjUxMzg5IDU5Mi44NTAzNyA1NTEuNTI3NzggNTkzLjI4OTExIDU1Ny41NDE2NyA1OTMuNTc4ODMgQyA1NjMuNTU1NTYgNTkzLjg2ODU1IDU2OS41Njk0NCA1OTQuMDA5MjQgNTc1LjU4MzMzIDU5My45OTk1MyBDIDU4MS41OTcyMiA1OTMuOTg5ODIgNTg3LjYxMTExIDU5My44Mjk3MSA1OTMuNjI1IDU5My41MjA3NiBDIDU5OS42Mzg4OSA1OTMuMjExODEgNjA1LjY1Mjc4IDU5Mi43NTQwMyA2MTEuNjY2NjcgNTkyLjE1MTg4IEMgNjE3LjY4MDU2IDU5MS41NDk3MyA2MjMuNjk0NDQgNTkwLjgwMzIzIDYyOS43MDgzMyA1ODkuOTE5NjUgQyA2MzUuNzIyMjIgNTg5LjAzNjA4IDY0MS43MzYxMSA1ODguMDE1NDYgNjQ3Ljc1IDU4Ni44Njc3NCBDIDY1My43NjM4OSA1ODUuNzIwMDIgNjU5Ljc3Nzc4IDU4NC40NDUyMyA2NjUuNzkxNjcgNTgzLjA1NTggQyA2NzEuODA1NTYgNTgxLjY2NjM4IDY3Ny44MTk0NCA1ODAuMTYyMzUgNjgzLjgzMzMzIDU3OC41NTgzOSBDIDY4OS44NDcyMiA1NzYuOTU0NDMgNjk1Ljg2MTExIDU3NS4yNTA1NyA3MDEuODc1IDU3My40NjM0NCBDIDcwNy44ODg4OSA1NzEuNjc2MzEgNzEzLjkwMjc4IDU2OS44MDU5NCA3MTkuOTE2NjcgNTY3Ljg3MDU4IEMgNzI1LjkzMDU2IDU2NS45MzUyMiA3MzEuOTQ0NDQgNTYzLjkzNDkxIDczNy45NTgzMyA1NjEuODg5MTcgQyA3NDMuOTcyMjIgNTU5Ljg0MzQzIDc0OS45ODYxMSA1NTcuNzUyMyA3NTYgNTU1LjYzNjE4IEMgNzYyLjAxMzg5IDU1My41MjAwNiA3NjguMDI3NzggNTUxLjM3ODk5IDc3NC4wNDE2NyA1NDkuMjMzODYgQyA3ODAuMDU1NTYgNTQ3LjA4ODc0IDc4Ni4wNjk0NCA1NDQuOTM5NiA3OTIuMDgzMzMgNTQyLjgwNzQyIEMgNzk4LjA5NzIyIDU0MC42NzUyNSA4MDQuMTExMTEgNTM4LjU2MDA2IDgxMC4xMjUgNTM2LjQ4MjUyIEMgODE2LjEzODg5IDUzNC40MDQ5OCA4MjIuMTUyNzggNTMyLjM2NTExIDgyOC4xNjY2NyA1MzAuMzgyODMgQyA4MzQuMTgwNTYgNTI4LjQwMDU1IDg0MC4xOTQ0NCA1MjYuNDc1ODggODQ2LjIwODMzIDUyNC42Mjc2MiBDIDg1Mi4yMjIyMiA1MjIuNzc5MzYgODU4LjIzNjExIDUyMS4wMDc1MyA4NjQuMjUgNTE5LjMyOTQzIEMgODcwLjI2Mzg5IDUxNy42NTEzNCA4NzYuMjc3NzggNTE2LjA2Njk5IDg4Mi4yOTE2NyA1MTQuNTkxODcgQyA4ODguMzA1NTYgNTEzLjExNjc1IDg5NC4zMTk0NCA1MTEuNzUwODcgOTAwLjMzMzMzIDUxMC41MDc1NyBDIDkwNi4zNDcyMiA1MDkuMjY0MjcgOTEyLjM2MTExIDUwOC4xNDM1NiA5MTguMzc1IDUwNy4xNTYzOSBDIDkyNC4zODg4OSA1MDYuMTY5MjIgOTMwLjQwMjc4IDUwNS4zMTU2IDkzNi40MTY2NyA1MDQuNjAzODYgQyA5NDIuNDMwNTYgNTAzLjg5MjEzIDk0OC40NDQ0NCA1MDMuMzIyMjggOTU0LjQ1ODMzIDUwMi44OTk5IEMgOTYwLjQ3MjIyIDUwMi40Nzc1MiA5NjYuNDg2MTEgNTAyLjIwMjYgOTcyLjUgNTAyLjA3NzgyIEMgOTc4LjUxMzg5IDUwMS45NTMwNSA5ODQuNTI3NzggNTAxLjk3ODQzIDk5MC41NDE2NyA1MDIuMTUzNzEgQyA5OTYuNTU1NTYgNTAyLjMyODk5IDEwMDIuNTY5NDQgNTAyLjY1NDE2IDEwMDguNTgzMzMgNTAzLjEyNjA2IEMgMTAxNC41OTcyMiA1MDMuNTk3OTcgMTAyMC42MTExMSA1MDQuMjE2NTkgMTAyNi42MjUgNTA0Ljk3NTg4IEMgMTAzMi42Mzg4OSA1MDUuNzM1MTggMTAzOC42NTI3OCA1MDYuNjM1MTUgMTA0NC42NjY2NyA1MDcuNjY2OTkgQyAxMDUwLjY4MDU2IDUwOC42OTg4NCAxMDU2LjY5NDQ0IDUwOS44NjI1NSAxMDYyLjcwODMzIDUxMS4xNDY3NyBDIDEwNjguNzIyMjIgNTEyLjQzMDk5IDEwNzQuNzM2MTEgNTEzLjgzNTcgMTA4MC43NSA1MTUuMzQ3MTggQyAxMDg2Ljc2Mzg5IDUxNi44NTg2NiAxMDkyLjc3Nzc4IDUxOC40NzY4OSAxMDk4Ljc5MTY3IDUyMC4xODYwNyBDIDExMDQuODA1NTYgNTIxLjg5NTI2IDExMTAuODE5NDQgNTIzLjY5NTM3IDExMTYuODMzMzMgNTI1LjU2ODg0IEMgMTEyMi44NDcyMiA1MjcuNDQyMzEgMTEyOC44NjExMSA1MjkuMzg5MSAxMTM0Ljg3NSA1MzEuMzkwMjIgQyAxMTQwLjg4ODg5IDUzMy4zOTEzNCAxMTQ2LjkwMjc4IDUzNS40NDY3NSAxMTUyLjkxNjY3IDUzNy41MzYzOSBDIDExNTguOTMwNTYgNTM5LjYyNjAzIDExNjQuOTQ0NDQgNTQxLjc0OTg3IDExNzAuOTU4MzMgNTQzLjg4NzE3IEMgMTE3Ni45NzIyMiA1NDYuMDI0NDcgMTE4Mi45ODYxMSA1NDguMTc1MiAxMTg5IDU1MC4zMTgzNyIgc3Ryb2tlPSIjNTlCMjlGIiBzdHJva2Utd2lkdGg9IjY2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIGZpbGw9Im5vbmUiLz48L3N2Zz4=" alt="MANATY LAB"></a><a class="home" href="./" aria-label="PROOF STEPS ホーム"><strong>PROOF STEPS</strong></a><small>合同の証明</small>
+<div class="tools">
+<button id="undo" aria-label="1手戻す" title="1手戻す"><svg viewBox="0 0 24 24"><path d="M9 4 3 10l6 6M3 10h11a6 6 0 0 1 0 12h-3"/></svg></button>
+<button id="restart" aria-label="最初から" title="最初から"><svg viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></svg></button>
+</div></div></header>
+<main>
+<section aria-label="問題と図">
+<div class="prob">
+<div class="line"><span class="tag">仮定</span><span id="givens"></span></div>
+<div class="line target"><span class="tag">結論</span><span id="goal"></span></div>
+</div>
+<div class="board"><svg viewBox="0 0 344 232" class="diagram" id="fig" role="group" aria-label="たこ形の四角形ABCD。対角線ACで左右に分かれた図"></svg></div>
+<div class="mem" id="mem" aria-label="証明に使う3組"></div>
+</section>
+<section class="right">
+<div class="meta"><span id="current"></span><button id="hint"><svg viewBox="0 0 24 24"><path d="M8 14a7 7 0 1 1 8 0l-1 3H9zM10 21h4"/></svg>ヒント</button></div>
+<div class="steps" id="steps"></div>
+<div id="task" aria-live="polite"></div>
+<div id="answer" class="answer"></div>
+<div id="feed" role="status" class="feedback" hidden></div>
+<div id="bottom"></div>
+</section>
+</main>
+<dialog id="confirmBox"><strong>最初からやり直しますか？</strong><form method="dialog"><button>続ける</button><button value="restart" class="primary">やり直す</button></form></dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const M=s=>'<span class="math">'+s.replace(/[＝≡]/g,m=>'<span class="rel">'+(m==='＝'?'=':m)+'</span>')+'</span>';
+const tri=M('△ABC')+' と '+M('△ADC'), conclusion=M('∠BAC＝∠DAC');
+$('givens').innerHTML=M('AB＝AD')+'，'+M('BC＝DC');$('goal').innerHTML=conclusion+' を証明しよう。';
+const edges=['AB','AD','BC','DC','AC'],pairs=[['AB','AD'],['BC','DC'],['AC','AC']],colors=['#235aa5','#ad5309','#00786a'],classes=['blue','orange','green'];
+const pair=i=>M(pairs[i].join('＝'));
+const p={A:[172,36],B:[56,109],C:[172,196],D:[288,109]};
+const pos=k=>p[k].join(','),d=e=>'M'+pos(e[0])+'L'+pos(e[1]);
+const group=e=>pairs.findIndex(a=>a.includes(e));
+const titles=['仮定を図に表そう','もう1組、どの辺が使える？',pair(2)+' といえる理由は？','どの合同条件が使える？','対応する順に頂点を選ぼう',conclusion+' といえる理由は？','証明が完成しました'];
+const hints=[
+ '「仮定」に書かれた等式を1つ選び、左辺と右辺の線分を図で探そう。',
+ '左右の三角形の輪郭を、指で1周ずつなぞってみよう。2回通る辺はどこかな？',
+ '辺'+M('AC')+' は、左の三角形から見ても右の三角形から見ても同じ線分だね。',
+ 'そろえたのは辺の長さと角の大きさのどちらかな？　何組あるかも数えよう。',
+ '青と橙の辺が集まる点に注目。左の '+M('B')+' に対応する右の点はどれだろう？',
+ '合同な三角形をぴったり重ねたとき、色をつけた2つの角はどうなるかな？'
+];
+function initial(){return {step:0,selected:'',facts:[],letters:'',assisted:false}}
+let state=initial(),history=[],wrong=null;
+function save(){history.push({...state,facts:[...state.facts]})}
+function tell(msg,kind=false){const f=$('feed');f.hidden=!msg;f.innerHTML=msg;f.classList.toggle('hint',kind)}
+function finishAction(note=''){wrong=null;render();tell(note)}
+function fail(note){
+ state.assisted=true;tell(note,true);
+ $('feed').scrollIntoView({block:'nearest'});
+}
+function labels(){
+ for(const t of $('fig').querySelectorAll('text')){
+   const name=t.textContent, [x,y]=p[name],bb=t.getBBox(),adj={A:'BD',B:'AC',C:'BD',D:'AC'}[name];
+   const unit=([a,b])=>[a/Math.hypot(a,b),b/Math.hypot(a,b)];
+   const rays=[...adj].map(v=>unit([x-p[v][0],y-p[v][1]]));
+   const [u,v]=unit([rays[0][0]+rays[1][0],rays[0][1]+rays[1][1]]);
+   const offset=Math.abs(u)*bb.width/2+Math.abs(v)*bb.height/2+9;
+   t.setAttribute('transform','translate('+(x+u*offset-bb.x-bb.width/2)+' '+(y+v*offset-bb.y-bb.height/2)+')');
+ }
+}
+function figure(){
+ const i=state.step,chosen=state.selected;
+ let s='<polygon points="'+[...'ABC'].map(pos).join(' ')+'" fill="#dbeafb" fill-opacity=".76"/><polygon points="'+[...'ADC'].map(pos).join(' ')+'" fill="#fcebd0" fill-opacity=".76"/>';
+ if(i>=1)s='<polygon points="'+[...'ABC'].map(pos).join(' ')+'" fill="#daedef" /><polygon points="'+[...'ADC'].map(pos).join(' ')+'" fill="#e4f2ea"/>';
+ const ang=Math.atan2(p.A[0]-p.B[0],p.B[1]-p.A[1]);
+ if(i>=5)for(const sign of [-1,1]){
+   const r=32;
+   s+='<path d="M172 36 v'+r+' A'+r+' '+r+' 0 0 '+(sign<0?1:0)+' '+(172+sign*r*Math.sin(ang))+' '+(36+r*Math.cos(ang))+'Z" fill="'+(i===6?'#bc83e2':sign>0?'#f4ca8c':'#a3c9eb')+'" fill-opacity=".65" stroke="#8253a0" stroke-width="1.5"/>';
+ }
+ for(const e of edges){
+   const g=group(e),isKnown=state.facts.includes(g)||g===2&&i>=3,focus=chosen===e||e==='AC'&&i===2;
+   let c=focus?'#00776b':isKnown?colors[g]:'#253e54';
+   if(focus)s+='<path class="halo" d="'+d(e)+'" stroke="#92e1cd" stroke-width="13"/>';
+   s+='<path d="'+d(e)+'" class="edge" stroke="'+c+'" stroke-width="'+(focus?5:isKnown?3.5:2.4)+'"/>';
+   if(isKnown&&g<2){
+     const [x,y]=p[e[0]],[x2,y2]=p[e[1]],deg=Math.atan2(y2-y,x2-x)*180/Math.PI;
+     s+='<g transform="translate('+(x+x2)/2+' '+(y+y2)/2+') rotate('+deg+')"><path class="tick" stroke="'+c+'" d="'+(g?'M-3 -6V6 M3 -6V6':'M0 -6V6')+'"/></g>';
+   }
+ }
+ for(const [name,[x,y]] of Object.entries(p)){
+   if(i===4&&state.letters.includes(name))s+='<circle cx="'+x+'" cy="'+y+'" r="8" fill="#a3e1cc"/>';
+   s+='<circle cx="'+x+'" cy="'+y+'" r="3.3" fill="#182e42"/><text>'+name+'</text>';
+ }
+ if(i<=1)for(const e of edges){
+   const [x,y]=p[e[0]],[X,Y]=p[e[1]];
+   const length=Math.hypot(X-x,Y-y),angle=Math.atan2(Y-y,X-x)*180/Math.PI;
+   s+='<rect x="11" y="-23" width="'+(length-22)+'" height="46" transform="translate('+x+' '+y+') rotate('+angle+')" class="hit"  role="button" tabindex="0" aria-label="辺'+e+'" data-edge="'+e+'"/>';
+ }
+ $('fig').innerHTML=s;labels();
+}
+function segment(e){
+ const g=group(e),s=state;
+ if(s.step>1)return;
+ if(s.step===1){
+   if(g!==2)return fail(pair(g)+' は仮定でもう使ったね。印のない辺に注目しよう。');
+   save();s.step=2;finishAction();return;
+ }
+ if(s.facts.includes(g))return fail(pair(g)+' は確認できたね。もう一つの仮定を図で表そう。');
+ if(g===2)return fail('この辺もあとで使うよ。まずは問題文に書かれた等式を図で表そう。');
+ if(s.selected===e){save();s.selected='';finishAction();return}
+ if(!s.selected){save();s.selected=e;finishAction();return}
+ if(group(s.selected)!==g)return fail(M(s.selected)+' と '+M(e)+' が等しいとは仮定に書かれていないね。'+M(s.selected)+' と対になる辺をもう一度探そう。');
+ save();s.selected='';s.facts.push(g);if(s.facts.length===2)s.step=1;
+ finishAction(s.step===0?'1組そろったね。もう1組も探そう。':'');
+}
+const menus={
+ 2:[['仮定に書かれているから','仮定にあるのは '+pair(0)+' と '+pair(1)+' の2組だね。'],['2つの三角形に共通だから',''],['合同な図形の対応する辺だから','いまは合同を示すための根拠を集めている途中だよ。合同はまだ使えないね。']],
+ 3:[['2組の辺とその間の角がそれぞれ等しい','まだ角の大きさが等しいことは示していないよ。'],['1組の辺とその両端の角がそれぞれ等しい','そろった3組のうち、角についての等式はあるかな？'],['3組の辺がそれぞれ等しい','']],
+ 5:[['合同な図形の対応する角の大きさは等しい',''],['対頂角は等しい','この2つの角は辺を共有しているね。対頂角の位置にはないよ。'],['合同な図形の対応する辺の長さは等しい','結論は辺の長さと角の大きさのどちらについてかな？']]
+};
+function decide(n){
+ const opt=menus[state.step][n];if(opt[1]){wrong=n;document.querySelectorAll('.pick').forEach((b,k)=>b.classList.toggle('wrong',k===n));fail(opt[1]);return}
+ save();state.step++;finishAction();
+}
+function point(e){
+ if(state.step!==4)return;
+ const idx=state.letters.length,correct='ADC'[idx];
+ if(e!==correct)return fail(['共有している辺の上側の端点が、左の '+M('A')+' と重なるよ。','左の '+M('B')+' は2種類の印がついた辺の交点。右ではどこかな？','右の三角形で、共通の辺の下側の端点はどれかな？'][idx]);
+ save();state.letters+=e;if(idx===2)state.step=5;finishAction();
+}
+function proof(){
+ let html='<div>'+tri+' において、</div><div>仮定より、</div>';
+ state.facts.forEach((g,i)=>html+='<div class="eq">'+pair(g)+'　…'+['①','②'][i]+'</div>');
+ if(state.step>=3)html+='<div>辺 '+M('AC')+' は共通だから、</div><div class="eq">'+pair(2)+'　…③</div>';
+ if(state.step>=4)html+='<div>①、②、③より、3組の辺がそれぞれ等しいから、</div>';
+ if(state.step>=5)html+='<div class="eq">'+M('△ABC≡△ADC')+'</div>';
+ if(state.step===6)html+='<div>合同な図形の対応する角の大きさは等しいから、</div><div class="eq"><strong>'+conclusion+'</strong></div>';
+ return '<div class="proof">'+html+'</div>';
+}
+function render(){
+ const i=state.step,sel=state.selected;
+ document.body.dataset.step=String(i);
+ $('undo').disabled=!history.length;$('hint').hidden=i===6;
+ $('current').textContent=i===6?'✓  証明完成':'STEP '+(i+1)+' / 6　'+['仮定','図から発見','根拠','合同条件','対応順','結論'][i];
+ $('steps').innerHTML=Array.from({length:6},(_,n)=>'<i class="'+(i>n?'done':i===n?'now':'')+'"></i>').join('');
+ $('mem').innerHTML=[...state.facts,...Array(2-state.facts.length).fill(-1),i>=3?2:-1].map((g,n)=>g===-1?'<div class="slot">'+(n+1)+'組目</div>':'<div class="slot '+classes[g]+'"><small>'+(g===2?'共通':'仮定')+'</small>'+pair(g)+'</div>').join('');
+ figure();
+ const instructions=[sel?M(sel)+' と等しい辺を、もう1本選ぼう。':'等しい辺を、図で1組ずつタップしよう。どちらの組からでも始められるよ。',
+ tri+' を比べて、残りの1本を図から選ぼう。',
+ '選んだ辺が、左右の三角形でどう使われているかに注目しよう。','3組の等式を見て、使える合同条件を選ぼう。',
+ M('△ABC')+' の '+M('A')+'、'+M('B')+'、'+M('C')+' に対応する頂点を順に選ぼう。',
+ '色をつけた2つの角に注目しよう。',''];
+ $('task').innerHTML='<h1>'+titles[i]+'</h1>'+(i===6?proof():'<p class="instruction">'+instructions[i]+'</p>');
+ const key=(arr,attr)=>'<div class="row">'+arr.map(e=>'<button data-'+attr+'="'+e+'" aria-label="'+e+'" aria-pressed="'+(sel===e)+'">'+M(e)+'</button>').join('')+'</div>';
+ if(i<2)$('answer').innerHTML=key(['AB','BC','AC','AD','DC'],'edge');
+ else if(i===4)$('answer').innerHTML='<div class="selected">'+M('△ABC≡△')+'<span class="math">'+[0,1,2].map(n=>'<span class="box">'+(state.letters[n]||'')+'</span>').join('')+'</span></div>'+key(['A','C','D'],'point');
+ else if(i===6)$('answer').innerHTML='<button class="primary" data-repeat="1">もう一度、自分で証明する</button><a class="return" href="./">PROOF STEPSの演習へ →</a>';
+ else $('answer').innerHTML=menus[i].map(([caption],n)=>'<button class="pick" data-index="'+n+'"><span class="letter">'+(n+1)+'</span>'+caption+'</button>').join('');
+ $('bottom').innerHTML=i<6&&state.facts.length?'<details><summary>ここまでの証明を見る</summary>'+proof()+'</details>':'';
+ document.querySelector('.right').scrollTop=0;window.scrollTo(0,0);
+}
+function reset(){history=[];state=initial();finishAction();window.scrollTo(0,0)}
+$('restart').onclick=()=>{if(history.length)$('confirmBox').showModal();else reset()};
+$('confirmBox').onclose=()=>{if($('confirmBox').returnValue==='restart')reset();$('confirmBox').returnValue=''};
+$('hint').onclick=()=>fail(hints[state.step]);
+$('undo').onclick=()=>{if(history.length){state=history.pop();finishAction()}};
+document.addEventListener('click',e=>{
+ const target=e.target.closest('[data-edge],[data-point],[data-index],[data-repeat]');if(!target)return;
+ const a=target.dataset;if(a.edge)segment(a.edge);else if(a.point)point(a.point);else if(a.index!==undefined)decide(+a.index);else reset();
+});
+$('fig').addEventListener('keydown',e=>{if(e.target.dataset.edge&&['Enter',' '].includes(e.key)){e.preventDefault();segment(e.target.dataset.edge)}});
+render();document.fonts.ready.then(labels);
+
+</script></body></html>

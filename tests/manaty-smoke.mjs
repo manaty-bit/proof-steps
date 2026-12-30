@@ -1,5 +1,32 @@
 export const languages=['ja'];
 export async function smoke({page,width,checkpoint,assert}){
+ // The one-problem trial is a separate page and must not count as scored work.
+ const stored=()=>page.evaluate(()=>JSON.stringify({...localStorage}));
+ const recordBefore=await stored();
+ await page.locator('a.trial').click();
+ await page.locator('#fig').waitFor();
+ await checkpoint('first-start',{controls:['#undo','#hint','button[data-edge="AC"]']});
+ const touch=async selector=>{
+   const el=page.locator(selector);
+   if(width<500)await el.tap();else await el.click();
+ };
+ for(const edge of ['DC','BC','AD','AB'])await touch('#fig [data-edge="'+edge+'"]');
+ assert.equal(await page.locator('body').getAttribute('data-step'),'1');
+ assert.ok(!(await page.locator('#mem').innerText()).includes('AC'));
+ await touch('#fig [data-edge="AC"]');
+ await touch('[data-index="2"]');
+ assert.equal(await page.locator('body').getAttribute('data-step'),'2');
+ await touch('[data-index="1"]');
+ await touch('[data-index="2"]');
+ for(const pt of ['A','D','C'])await touch('[data-point="'+pt+'"]');
+ await touch('[data-index="0"]');
+ await checkpoint('first-complete',{controls:['[data-repeat]','.return']});
+ assert.equal(await page.locator('body').getAttribute('data-step'),'6');
+ assert.match(await page.locator('#task').textContent(),/△ABC≡△ADC/);
+ assert.match(await page.locator('#task').textContent(),/∠BAC=∠DAC/);
+ assert.equal(await stored(),recordBefore);
+ await page.locator('.return').click();
+ await page.locator('#beginStep').waitFor();
  const click=async v=>page.locator('[data-key='+JSON.stringify(v)+']').click();
  const state=()=>page.evaluate(()=>screen);
  const fit=async()=>{if(width>=1000)assert(await page.evaluate(()=>document.documentElement.scrollHeight<=innerHeight+2),'Vertical overflow')};
